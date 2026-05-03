@@ -30,6 +30,9 @@ yarn-error.*
 .DS_Store
 *.pem
 
+# Local product notes (do not publish)
+Emo paint doc.docx
+
 # local env files
 .env*.local
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" role="img" aria-label="EmoPaint">
+  <defs>
+    <linearGradient id="epFav" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="45%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="9" fill="#f0fdfa"/>
+  <path
+    d="M5.5 21.5c3-8 8-14 15.5-12.5 4 1 6.5 5 6 9.5-.8 7-8 12-15.5 10"
+    stroke="url(#epFav)"
+    stroke-width="2.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+  <path
+    d="M8 11.5c3.5 5 8 7.5 14 4.5"
+    stroke="url(#epFav)"
+    stroke-width="1.6"
+    stroke-linecap="round"
+    opacity="0.88"
+    fill="none"
+  />
+</svg>
